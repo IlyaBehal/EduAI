@@ -1,0 +1,110 @@
+.materials-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.material-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.file-icon {
+    width: 52px;
+    height: 60px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.file-icon.pdf {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.file-icon.docx {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.material-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.material-info h3 {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.material-info p {
+    font-size: 13px;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.material-info small {
+    font-size: 12px;
+}
+
+.material-card .error-message {
+    width: 100%;
+}
+
+.material-card .error-message:empty {
+    display: none;
+}
+
+.material-notice {
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.upload-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.upload-status[hidden] {
+    display: none;
+}
+
+.spinner {
+    width: 22px;
+    height: 22px;
+    border: 3px solid var(--primary-light);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    flex-shrink: 0;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .material-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .material-card .btn {
+        width: 100%;
+    }
+}

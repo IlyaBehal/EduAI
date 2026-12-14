@@ -1,0 +1,119 @@
+.grading-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.grading-scores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.grading-score-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.grading-score-card strong {
+    font-size: 38px;
+    color: var(--primary);
+}
+
+.grading-feedback p {
+    margin-top: 16px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#grading-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.grading-message {
+    padding: 18px;
+    border-radius: 10px;
+    background: var(--background);
+}
+
+.grading-message.user {
+    background: var(--primary-light);
+}
+
+.grading-message strong {
+    color: var(--primary);
+    font-size: 13px;
+}
+
+.grading-message p {
+    margin-top: 10px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.review-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-danger {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.btn-danger:hover {
+    background: #fecaca;
+}
+
+.teacher-result {
+    width: 100%;
+}
+
+.final-grade-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.final-grade-card strong {
+    font-size: 42px;
+}
+
+.teacher-feedback {
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.teacher-feedback:empty {
+    display: none;
+}
+
+@media (max-width: 700px) {
+
+    .grading-scores {
+        grid-template-columns: 1fr;
+    }
+
+    .review-actions {
+        flex-direction: column;
+    }
+
+    .review-actions button {
+        width: 100%;
+    }
+}

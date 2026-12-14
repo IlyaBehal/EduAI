@@ -1,0 +1,138 @@
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.section-header h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.discipline-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(min(100%, 260px), 1fr)
+    );
+    gap: 20px;
+}
+
+.discipline-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.discipline-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 24px;
+}
+
+.discipline-description {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.discipline-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.section-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-secondary {
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.back-button {
+    background: none;
+    border: none;
+    color: var(--primary);
+    padding: 0;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.discipline-tabs {
+    display: flex;
+    gap: 24px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+    overflow-x: auto;
+}
+
+.tab-button {
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: 14px 6px;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.tab-button.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+    font-weight: 600;
+}
+
+.enroll-form {
+    display: flex;
+    gap: 12px;
+    margin: 24px 0 16px;
+}
+
+.enroll-form input {
+    flex: 1;
+    min-width: 0;
+}
+
+.student-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.student-row:last-child {
+    border-bottom: none;
+}
+
+.student-row p {
+    font-size: 13px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .enroll-form {
+        flex-direction: column;
+    }
+}

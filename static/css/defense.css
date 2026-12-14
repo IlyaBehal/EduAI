@@ -1,0 +1,162 @@
+.defense-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.defense-progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.defense-progress-track {
+    height: 9px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    overflow: hidden;
+}
+
+#defense-progress-bar {
+    height: 100%;
+    width: 0;
+    background: white;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.defense-panel {
+    height: 550px;
+    margin-bottom: 24px;
+}
+
+#defense-status {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+#defense-voice-toggle {
+    margin-left: auto;
+}
+
+#defense-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    padding: 16px;
+    border-top: 1px solid var(--border);
+}
+
+#defense-form[hidden] {
+    display: none;
+}
+
+#defense-input {
+    flex: 1;
+    min-width: 0;
+    resize: vertical;
+    max-height: 150px;
+}
+
+#defense-error {
+    padding: 8px 16px;
+}
+
+#defense-error:empty {
+    display: none;
+}
+
+#defense-record.recording {
+    background: #fee2e2;
+    color: #dc2626;
+    animation: recording-pulse 1s infinite;
+}
+
+.defense-result-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 32px;
+}
+
+.result-success-icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    background: #dcfce7;
+    color: #16a34a;
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.result-score {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+#ai-score {
+    font-size: 64px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+#max-score {
+    font-size: 26px;
+    color: var(--muted);
+}
+
+.result-score-track {
+    width: 100%;
+    max-width: 400px;
+    height: 12px;
+    background: var(--primary-light);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#result-score-bar {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+}
+
+.result-feedback {
+    width: 100%;
+    padding: 20px;
+    background: var(--background);
+    border-radius: 12px;
+}
+
+.result-feedback p {
+    margin-top: 14px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.defense-result-card .material-notice {
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+
+    #defense-form {
+        flex-wrap: wrap;
+    }
+
+    #defense-input {
+        flex-basis: 100%;
+    }
+
+    #defense-send {
+        flex: 1;
+    }
+
+    .defense-result-card {
+        padding: 20px;
+    }
+}

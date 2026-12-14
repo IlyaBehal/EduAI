@@ -1,0 +1,131 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+}
+
+.chat-container {
+    width: 95%;
+    max-width: 850px;
+    height: 85dvh;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px #00000010;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    padding: 20px 25px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+header h2 {
+    margin: 0 0 6px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+}
+
+#messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.message {
+    padding: 14px 18px;
+    border-radius: 16px;
+    max-width: 80%;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.assistant {
+    background: #f1f5f9;
+    align-self: flex-start;
+}
+
+.user {
+    background: #2563eb;
+    color: white;
+    align-self: flex-end;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+footer {
+    text-align: center;
+    padding: 0 0 15px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+#mic-button {
+    background: #e2e8f0;
+    color: #334155;
+    min-width: 48px;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#mic-button:hover {
+    background: #cbd5e1;
+}
+
+#mic-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
